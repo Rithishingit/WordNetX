@@ -1,0 +1,16 @@
+{
+  "name": "WordNetX",
+  "short_name": "WordNetX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090c",
+  "theme_color": "#08090c",
+  "icons": [
+    {
+      "src": "/static/icons/wordnetx-mark.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <div class="eyebrow">PRIVATE WORKSPACE</div>
+    <h1>Build beside the graph.</h1>
+    <p>Notes and imports are stored separately from canonical WordNet data.</p>
+  </div>
+</section>
+
+<section class="workspace-grid">
+  <section class="panel">
+    <div class="panel-label">NOTES</div>
+    <form data-note-form class="stack">
+      <input data-note-title placeholder="Note title">
+      <textarea data-note-body placeholder="A thought, observation or research lead..."></textarea>
+      <button class="button primary">Save note</button>
+    </form>
+    <div data-notes class="notes-list"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-label">IMPORT</div>
+    <h2>Bring your own text.</h2>
+    <p>CSV, JSON, TXT and Markdown files are stored as inert workspace content.</p>
+    <form data-import-form class="import-zone">
+      <input type="file" name="file" accept=".txt,.md,.markdown,.json,.csv">
+      <button class="button ghost">Import file</button>
+    </form>
+    <div data-import-status class="muted"></div>
+  </section>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/workspace.js" defer></script>{% endblock %}

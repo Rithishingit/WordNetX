@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="WordNetX — semantic intelligence, locally.">
+  <link rel="manifest" href="/static/manifest.json">
+  <link rel="icon" href="/static/icons/wordnetx-mark.png">
+  <link rel="stylesheet" href="/static/app.css">
+  <title>{{ title }} · WordNetX</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="WordNetX home">
+      <img src="/static/icons/wordnetx-mark.png" alt="" class="brand-mark">
+      <span>WordNet<span class="brand-x">X</span></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="/explore">Explore</a>
+      <a href="/analyze">Analyze</a>
+      <a href="/workspace">Workspace</a>
+    </nav>
+    <div class="top-actions">
+      <button class="command-button" data-command-open aria-label="Open command palette"><span class="shortcut">Ctrl K</span></button>
+      <button class="round-button" data-theme-toggle aria-label="Change appearance">X</button>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <div class="palette-backdrop" data-palette hidden>
+    <section class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+      <input data-command-input placeholder="Search WordNetX..." autocomplete="off">
+      <div class="palette-list">
+        <a href="/explore">Explore a concept</a>
+        <a href="/analyze">Analyze text</a>
+        <a href="/workspace">Open workspace</a>
+        <button data-theme-toggle>Change appearance</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

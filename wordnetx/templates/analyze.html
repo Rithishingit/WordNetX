@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <div class="eyebrow">NLP WORKSPACE</div>
+    <h1>Read a piece of text.</h1>
+    <p>WordNetX checks the text against the real local lexical graph.</p>
+  </div>
+</section>
+
+<section class="analyze-layout">
+  <form class="panel input-panel" data-analyze-form>
+    <div class="panel-label">INPUT</div>
+    <textarea data-analyze-input placeholder="Paste a paragraph, abstract, note or research idea..."></textarea>
+    <div class="panel-footer"><span>Local lookup · no API key</span><button class="button primary">Analyze</button></div>
+  </form>
+  <section class="panel output-panel">
+    <div class="panel-label">SEMANTIC OUTPUT <span data-analyze-meta></span></div>
+    <div data-analyze-output class="empty-state">Results will appear here.</div>
+  </section>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/analyze.js" defer></script>{% endblock %}

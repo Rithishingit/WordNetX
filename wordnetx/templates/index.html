@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">WORDNETX · LOCAL SEMANTIC ENGINE</div>
+    <h1>See how<br>language<br><em>connects.</em></h1>
+    <p class="hero-lede">Explore real lexical meaning, relationships and senses without sending your words to a hosted AI service.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="/explore">Explore language</a>
+      <a class="button ghost" href="/analyze">Analyze text</a>
+    </div>
+    <div class="truth-line"><span class="status-dot"></span> Open English WordNet 2025 · local data</div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="orb"></div>
+    <div class="network-line line-a"></div>
+    <div class="network-line line-b"></div>
+    <div class="network-line line-c"></div>
+    <span class="node n1">meaning</span>
+    <span class="node n2">context</span>
+    <span class="node n3">concept</span>
+    <span class="node n4">relation</span>
+    <img src="/static/icons/wordnetx-mark.png" class="hero-logo" alt="">
+  </div>
+</section>
+
+<section class="feature-strip">
+  <article><span>01</span><h2>Explore</h2><p>Search real English WordNet senses and follow their relations.</p></article>
+  <article><span>02</span><h2>Analyze</h2><p>Drop in text and see which words have lexical senses in the dataset.</p></article>
+  <article><span>03</span><h2>Keep local</h2><p>Your notes and imports live in a separate workspace database.</p></article>
+</section>
+{% endblock %}

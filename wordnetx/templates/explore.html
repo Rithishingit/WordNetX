@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <div class="eyebrow">SEMANTIC EXPLORER</div>
+    <h1>Explore meaning.</h1>
+    <p>Search the English lexical graph, then follow the relationships.</p>
+  </div>
+  <form class="search-form" data-search-form>
+    <label class="sr-only" for="search">Search</label>
+    <span class="search-icon">⌕</span>
+    <input id="search" name="q" data-search-input placeholder="Try: language, software, intelligence..." autocomplete="off">
+    <select name="pos" data-pos aria-label="Part of speech">
+      <option value="">All</option>
+      <option value="n">Noun</option>
+      <option value="v">Verb</option>
+      <option value="a">Adjective</option>
+      <option value="r">Adverb</option>
+    </select>
+    <button class="button primary" type="submit">Search</button>
+  </form>
+</section>
+
+<section class="explore-layout">
+  <aside class="result-panel">
+    <div class="panel-label">RESULTS <span data-result-meta></span></div>
+    <div data-results class="results empty-state">Search for a word to begin.</div>
+  </aside>
+  <section class="concept-panel">
+    <div class="panel-label">CONCEPT</div>
+    <div data-concept class="empty-state large">Select a result.</div>
+  </section>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/explore.js" defer></script>{% endblock %}
